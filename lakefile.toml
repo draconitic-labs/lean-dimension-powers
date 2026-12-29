@@ -1,0 +1,16 @@
+name = "powers"
+allowNonModules = true
+defaultTargets = ["Powers"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "Powers"
+
+[[require]]
+name = "fixed-point-theorems"
+git = "https://github.com/harfe/fixed-point-theorems-lean4.git"
+rev = "93a3eed3364281a9dbf9652bb52356a8db65057c"
